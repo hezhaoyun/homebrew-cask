@@ -5,14 +5,14 @@ cask "xiangqi-commune" do
   url "https://chessroad.cn/desktop/XiangqiCommune-#{version}.dmg"
   name "象棋公社"
   desc "Chinese chess app with AI review and PGN study tools"
-  homepage "https://chessroad.cn"
+  homepage "https://chessroad.cn/"
 
   livecheck do
     skip "Versioned download URL is updated manually."
   end
 
   auto_updates true
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "象棋公社.app"
 
